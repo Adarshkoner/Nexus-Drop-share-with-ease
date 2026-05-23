@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Drop",
+  "description": "High-speed peer-to-peer large file transfer app with futuristic Liquid Crystal UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
